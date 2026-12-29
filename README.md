@@ -1,54 +1,52 @@
 # 🌱 VFARM – AI-Powered Smart Agriculture Rover
 
-**VFARM** là dự án robot nông nghiệp thông minh ứng dụng **Artificial Intelligence (AI)** và **Internet of Things (IoT)**, hướng đến tự động hóa quá trình giám sát, kiểm tra và theo dõi tình trạng cây trồng.
+**VFARM** is a smart agricultural robotics project that leverages **Artificial Intelligence (AI)** and the **Internet of Things (IoT)** to automate the monitoring, inspection, and tracking of crop health.
 
-Dự án kết hợp công nghệ Robotics, Computer Vision và AI nhằm hỗ trợ người dùng quản lý khu vực trồng cây hiệu quả hơn, giảm sự phụ thuộc vào quá trình kiểm tra thủ công.
+The project integrates robotics, computer vision, and AI to help users manage their cultivation areas more efficiently, reducing the need for manual, labor-intensive inspections.
 
 ---
 
 ## 🚀 Key Features
 
-- **Autonomous Inspection:** Tự động di chuyển theo tuyến đường và lịch trình được thiết lập trước.
-- **Follow-me Mode:** Nhận diện và tự động di chuyển theo người dùng.
-- **AI Crop Monitoring:** Phân tích hình ảnh để đánh giá tình trạng cây trồng và phát hiện dấu hiệu bất thường.
-- **Environmental Monitoring:** Thu thập dữ liệu môi trường thông qua hệ thống cảm biến.
-- **Real-time Data Transmission:** Truyền video và dữ liệu cảm biến về trạm trung tâm.
-- **Inspection History:** Lưu trữ, xem lại và trích xuất video theo từng ngày kiểm tra.
-- **Smart Notifications:** Gửi báo cáo và cảnh báo đến ứng dụng người dùng.
-- **Charging Station:** Trạm sạc riêng giúp xe sẵn sàng cho lần vận hành tiếp theo.
+- **Autonomous Inspection:** Automatically navigates along pre-set routes and schedules.
+- **Follow-me Mode:** Detects and automatically follows the user.
+- **AI Crop Monitoring:** Analyzes imagery to assess crop health and identify anomalies.
+- **Environmental Monitoring:** Collects environmental data via an integrated sensor system.
+- **Real-time Data Transmission:** Streams video and sensor data to a central station.
+- **Inspection History:** Stores, reviews, and exports video footage from each inspection session.
+- **Smart Notifications:** Sends reports and alerts directly to the user’s application.
+- **Charging Station:** A dedicated charging dock ensures the rover is ready for its next operation.
 
 ## 🏗️ System Architecture
 
-VFARM được cấu thành từ 3 thành phần chính:
+VFARM consists of three main components:
 
 ### 1. Rover – Mobile Robot
-- ESP32-S3 làm bộ điều khiển chính.
-- Hệ thống 4 động cơ.
-- USB Camera đặt trên cao.
-- Hệ thống cảm biến môi trường.
-- Đèn chiếu sáng phía trước.
-- Khoang chứa dụng cụ và vật tư.
+- ESP32-S3 as the primary controller.
+- 4-motor drive system.
+- Elevated USB camera.
+- Environmental sensor suite.
+- Front-facing lighting.
+- Storage compartment for tools and supplies.
 
 ### 2. Station – Central Processing Unit
-- Raspberry Pi xử lý dữ liệu và vận hành AI.
-- Hỗ trợ AI Local và API.
-- Ổ đĩa lưu trữ video và dữ liệu kiểm tra.
-- Đế sạc cho robot.
-
-### 3. Guidance System
-- Hệ thống ray dẫn hướng.
-- Bộ thiết kế và thiết lập lộ trình.
-- Hỗ trợ robot di chuyển ổn định theo tuyến đường đã định.
+- Raspberry Pi for data processing and AI operations.
+- Supports both local AI processing and API integration.
+- Storage drive for video footage and inspection data.
+- Charging dock for the robot. ### 3. Guidance System
+- Guide rail system.
+- Route planning and configuration module.
+- Enables the robot to move reliably along a predefined path.
 
 ## 🤖 Operating Modes
 
 **Mode 1 – Autonomous Inspection**
 
-Robot tự động di chuyển theo lịch trình và tuyến đường được thiết lập. Trong quá trình hoạt động, camera ghi hình, cảm biến thu thập dữ liệu và truyền về Raspberry Pi để phân tích sau khi hoàn thành chuyến kiểm tra.
+The robot moves automatically according to a set schedule and route. During operation, its camera records footage and sensors collect data, which are then transmitted to a Raspberry Pi for analysis upon completion of the inspection run.
 
 **Mode 2 – Follow-me**
 
-Robot sử dụng camera để nhận diện và bám theo người dùng khi di chuyển trong khu vực trồng cây. Video và dữ liệu cảm biến được truyền về trạm trung tâm để AI phân tích theo thời gian thực.
+The robot uses its camera to identify and follow a user as they move through the cultivation area. Video and sensor data are transmitted to a central station, where AI performs real-time analysis.
 
 ## 🛠️ Technologies
 
@@ -63,18 +61,18 @@ Robot sử dụng camera để nhận diện và bám theo người dùng khi di
 
 ## 🎯 Project Goals
 
-- Tự động hóa quá trình kiểm tra và giám sát cây trồng.
-- Ứng dụng AI vào phân tích tình trạng thực vật.
-- Xây dựng hệ thống robot nông nghiệp có khả năng hoạt động linh hoạt.
-- Tích hợp Robotics, AI và IoT vào một hệ thống thống nhất.
-- Hướng đến giải pháp nông nghiệp thông minh và bền vững.
+- Automate the inspection and monitoring of crops.
+- Apply AI to analyze plant health and status.
+- Develop an agricultural robotic system capable of flexible operation.
+- Integrate Robotics, AI, and IoT into a unified system.
+- Advance smart and sustainable agricultural solutions.
 
 ## 👨‍💻 Development Team
 
 **VFARM Project**
 
-- **Lục Nhất Thịnh** (Github username: Luca-web10)
-- **Trần Lê Nam Khánh** (Github username: TLNKhanh)
+- **Luc Nhat Thinh** (GitHub username: Luca-web10)
+- **Tran Le Nam Khanh** (GitHub username: TLNKhanh)
 
 ## 📌 Project Information
 
